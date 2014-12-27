@@ -8,7 +8,6 @@ Status: Proposal
 * Logo
 * TermsAndConditions
 * AdditionalQuestions (list of dicts)
-** Question
-** Type
-** Choices (list of strings)
-* 
+  * Question
+  * Type
+  * Choices (list of strings)
